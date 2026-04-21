@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Nexus 9 Bite & Bounce — Cafe, Grill & Lounge | East Legon, Accra</title>
+  <meta name="description" content="Nexus 9 Bite & Bounce Cafe and Grill in East Legon, Accra. Serving Goat Jollof, Banku & Tilapia, Ghanaian Noodles, Chicken Fried Rice, fresh juices and more. Order now via WhatsApp!" />
+  <meta name="keywords" content="Nexus 9, Bite and Bounce, Accra lounge meals, Ghana jollof, banku tilapia, fried rice, Ghanaian noodles, East Legon restaurant, chop bar Accra" />
+  <meta name="author" content="Nexus 9 Bite & Bounce Cafe and Grill" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Nexus 9 Bite & Bounce — Cafe, Grill & Lounge | East Legon Accra" />
+  <meta property="og:description" content="Goat Jollof, Banku & Tilapia, Ghanaian Noodles, Fried Rice, fresh juices. Order now via WhatsApp — East Legon, Accra!" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nexus9biteandbounce.com" />
+
+  <!-- Security Headers (meta fallbacks; real headers should be set server-side) -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://maps.googleapis.com https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https:; frame-src https://www.google.com https://maps.google.com;" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta http-equiv="X-Frame-Options" content="SAMEORIGIN" />
+  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ============================================================
+     NAVIGATION BAR
+============================================================ -->
+<header id="navbar" class="navbar" role="banner">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo" aria-label="Nexus 9 Spaces Home">
+      <div class="nexus-logo">
+        <svg class="nexus-icon" viewBox="0 0 100 65" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M5 55H95V35C95 20 80 10 50 10C20 10 5 20 5 35V55Z" fill="currentColor" />
+          <path d="M12 55V44c0-2 1-3 3-3s3 1 3 3v11M24 55V44c0-2 1-3 3-3s3 1 3 3v11M36 55V44c0-2 1-3 3-3s3 1 3 3v11M48 55V44c0-2 1-3 3-3s3 1 3 3v11M60 55V44c0-2 1-3 3-3s3 1 3 3v11M72 55V44c0-2 1-3 3-3s3 1 3 3v11M84 55V44c0-2 1-3 3-3s3 1 3 3v11" stroke="white" stroke-width="1.2" />
+        </svg>
+        <div class="nexus-wordmark">
+          <div class="nexus-name-row">
+            <span class="nexus-txt-green">NE<span class="nexus-x-mega"></span>US</span>
+            <span class="nexus-9-box">9</span>
+          </div>
+          <div class="nexus-sub-txt">EVENTS</div>
+        </div>
+      </div>
+    </a>
+
+    <nav class="nav-links" id="navLinks" role="navigation" aria-label="Main navigation">
+      <a href="#home" class="nav-link active" data-section="home">Home</a>
+      <a href="#menu" class="nav-link" data-section="menu">Menu</a>
+      <a href="#specials" class="nav-link" data-section="specials">Specials</a>
+      <a href="#contact" class="nav-link" data-section="contact">Location</a>
+      <a href="#reviews" class="nav-link" data-section="reviews">Reviews</a>
+      <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="#order" class="btn btn-primary btn-order-nav" id="navOrderBtn" aria-label="Order Now">
+        <i class="fa-solid fa-shopping-bag" aria-hidden="true"></i> Order Now
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Nav Overlay -->
+<div class="mobile-overlay" id="mobileOverlay" aria-hidden="true"></div>
+
+<!-- ============================================================
+     HERO SECTION
+============================================================ -->
+<section id="home" class="hero" aria-label="Hero section">
+  <div class="hero-bg" role="img" aria-label="Restaurant ambiance background"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-badge animate-fadeInUp">
+      <span class="badge-dot"></span> Open Now · Mon–Sun 8AM–11PM
+    </div>
+
+    <div class="hero-brand-large animate-fadeInUp delay-1">
+      <div class="nexus-logo">
+        <svg class="nexus-icon" viewBox="0 0 100 65" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M5 55H95V35C95 20 80 10 50 10C20 10 5 20 5 35V55Z" fill="currentColor" />
+          <path d="M12 55V44c0-2 1-3 3-3s3 1 3 3v11M24 55V44c0-2 1-3 3-3s3 1 3 3v11M36 55V44c0-2 1-3 3-3s3 1 3 3v11M48 55V44c0-2 1-3 3-3s3 1 3 3v11M60 55V44c0-2 1-3 3-3s3 1 3 3v11M72 55V44c0-2 1-3 3-3s3 1 3 3v11M84 55V44c0-2 1-3 3-3s3 1 3 3v11" stroke="white" stroke-width="1.2" />
+        </svg>
+        <div class="nexus-wordmark">
+          <div class="nexus-name-row">
+            <span class="nexus-txt-green">NE<span class="nexus-x-mega"></span>US</span>
+            <span class="nexus-9-box">9</span>
+          </div>
+          <div class="nexus-sub-txt">EVENTS</div>
+        </div>
+      </div>
+    </div>
+    <h1 class="hero-title animate-fadeInUp delay-2">
+      Bite <span class="text-accent">&amp;</span> Bounce
+    </h1>
+    <p class="hero-sub animate-fadeInUp delay-3">
+      Accra's favourite Cafe &amp; Grill — Goat Jollof, Banku &amp; Tilapia, Ghanaian Noodles, Fried Rice &amp; more. Fresh daily in East Legon.
+    </p>
+    <div class="hero-ctas animate-fadeInUp delay-4">
+      <a href="#order" class="btn btn-primary btn-lg" id="heroOrderBtn">
+        <i class="fa-solid fa-utensils" aria-hidden="true"></i> Order Now
+      </a>
+      <a href="#menu" class="btn btn-outline btn-lg" id="heroMenuBtn">
+        <i class="fa-solid fa-book-open" aria-hidden="true"></i> View Menu
+      </a>
+      <a href="tel:+233504399821" class="btn btn-ghost btn-lg" id="heroCallBtn">
+        <i class="fa-solid fa-phone" aria-hidden="true"></i> Call Us
+      </a>
+    </div>
+    <div class="hero-stats animate-fadeInUp delay-5">
+      <div class="stat">
+        <strong>500+</strong><span>Daily Orders</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <strong>4.9★</strong><span>Rating</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <strong>15min</strong><span>Avg. Delivery</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll-indicator" aria-hidden="true">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>Scroll to explore</span>
+  </div>
+</section>
+
+<!-- ============================================================
+     FEATURED MEALS (HOME preview)
+============================================================ -->
+<section class="featured-section section" id="featured" aria-label="Featured meals">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Best Sellers</span>
+      <h2 class="section-title">Customer <span class="text-accent">Favourites</span></h2>
+      <p class="section-sub">The meals Accra can't stop talking about</p>
+    </div>
+    <div class="featured-grid" id="featuredGrid">
+      <!-- Populated by JS -->
+    </div>
+    <div class="section-cta">
+      <a href="#menu" class="btn btn-primary" id="viewFullMenuBtn">View Full Menu <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     DAILY SPECIALS
+============================================================ -->
+<section class="specials-section section" id="specials" aria-label="Daily specials">
+  <div class="specials-bg-pattern" aria-hidden="true"></div>
+  <div class="container">
+    <div class="section-header light">
+      <span class="section-tag">Limited Time</span>
+      <h2 class="section-title">Today's <span class="text-accent">Specials</span></h2>
+      <p class="section-sub">Updated daily — grab them before they run out!</p>
+    </div>
+
+    <!-- Countdown Timer -->
+    <div class="countdown-wrapper" aria-live="polite" aria-label="Time remaining for specials">
+      <div class="countdown-label"><i class="fa-solid fa-fire" aria-hidden="true"></i> Specials end in:</div>
+      <div class="countdown" id="countdown">
+        <div class="countdown-unit"><span id="cdHours">00</span><small>Hours</small></div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-unit"><span id="cdMinutes">00</span><small>Mins</small></div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-unit"><span id="cdSeconds">00</span><small>Secs</small></div>
+      </div>
+    </div>
+
+    <div class="specials-grid" id="specialsGrid">
+      <!-- Populated by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FULL MENU PAGE
+============================================================ -->
+<section class="menu-section section" id="menu" aria-label="Full menu">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Explore</span>
+      <h2 class="section-title">Our <span class="text-accent">Menu</span></h2>
+      <p class="section-sub">Fresh ingredients, bold flavours — something for everyone</p>
+    </div>
+
+    <!-- Menu Controls -->
+    <div class="menu-controls">
+      <div class="menu-search-wrap">
+        <i class="fa-solid fa-search" aria-hidden="true"></i>
+        <input
+          type="search"
+          id="menuSearch"
+          class="menu-search"
+          placeholder="Search meals, drinks..."
+          aria-label="Search menu items"
+          maxlength="100"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <button class="search-clear" id="searchClear" aria-label="Clear search" hidden>
+          <i class="fa-solid fa-times" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="menu-filter-wrap">
+        <label for="priceFilter" class="sr-only">Filter by price</label>
+        <select id="priceFilter" class="menu-filter" aria-label="Filter by price range">
+          <option value="all">All Prices</option>
+          <option value="budget">Budget (under ₵30)</option>
+          <option value="mid">Mid (₵30–₵60)</option>
+          <option value="premium">Premium (₵60+)</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Category Tabs -->
+    <div class="menu-tabs" id="menuTabs" role="tablist" aria-label="Menu categories">
+      <button class="menu-tab active" data-category="all" role="tab" aria-selected="true" aria-controls="menuGrid">All</button>
+      <button class="menu-tab" data-category="breakfast" role="tab" aria-selected="false">🌅 Breakfast</button>
+      <button class="menu-tab" data-category="lunch" role="tab" aria-selected="false">☀️ Lunch</button>
+      <button class="menu-tab" data-category="dinner" role="tab" aria-selected="false">🌙 Dinner</button>
+      <button class="menu-tab" data-category="local_drinks" role="tab" aria-selected="false">🌺 Local Drinks</button>
+      <button class="menu-tab" data-category="intl_drinks" role="tab" aria-selected="false">🥤 Int'l Drinks</button>
+      <button class="menu-tab" data-category="desserts" role="tab" aria-selected="false">🍰 Desserts</button>
+      <button class="menu-tab" data-category="combos" role="tab" aria-selected="false">🔥 Combos</button>
+    </div>
+
+    <!-- Menu Grid -->
+    <div class="menu-grid" id="menuGrid" role="tabpanel" aria-label="Menu items">
+      <!-- Populated by JS -->
+    </div>
+    <div class="menu-empty" id="menuEmpty" hidden>
+      <i class="fas fa-search" aria-hidden="true"></i>
+      <p>No meals found. Try a different search.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ORDER SECTION (WhatsApp + Cart)
+============================================================ -->
+<section class="order-section section" id="order" aria-label="Order section">
+  <div class="container">
+    <div class="order-layout">
+      <!-- Order Panel Left -->
+      <div class="order-panel">
+        <div class="section-header left">
+          <span class="section-tag">Quick Order</span>
+          <h2 class="section-title">Your <span class="text-accent">Order</span></h2>
+        </div>
+
+        <div class="cart-box" id="cartBox">
+          <div class="cart-empty" id="cartEmpty">
+            <i class="fa-solid fa-shopping-bag" aria-hidden="true"></i>
+            <p>Your cart is empty</p>
+            <a href="#menu" class="btn btn-primary btn-sm">Browse Menu</a>
+          </div>
+          <div class="cart-items" id="cartItems"></div>
+        </div>
+
+        <div class="cart-summary" id="cartSummary" hidden>
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span id="cartSubtotal">₵0.00</span>
+          </div>
+          <div class="summary-row">
+            <span>Delivery Fee</span>
+            <span id="cartDelivery">₵5.00</span>
+          </div>
+          <div class="summary-row total">
+            <span>Total</span>
+            <span id="cartTotal">₵5.00</span>
+          </div>
+        </div>
+
+        <div class="order-type-selector" id="orderTypeSelector" hidden>
+          <label class="order-radio">
+            <input type="radio" name="orderType" value="delivery" checked id="orderDelivery" />
+            <span><i class="fa-solid fa-motorcycle" aria-hidden="true"></i> Delivery</span>
+          </label>
+          <label class="order-radio">
+            <input type="radio" name="orderType" value="pickup" id="orderPickup" />
+            <span><i class="fa-solid fa-store" aria-hidden="true"></i> Pickup</span>
+          </label>
+        </div>
+
+        <div class="order-actions" id="orderActions" hidden>
+          <button class="btn btn-whatsapp btn-lg btn-block" id="whatsappOrderBtn" aria-label="Order via WhatsApp">
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Order via WhatsApp
+          </button>
+          <button class="btn btn-outline btn-sm btn-block" id="clearCartBtn" aria-label="Clear cart">
+            <i class="fa-solid fa-trash" aria-hidden="true"></i> Clear Cart
+          </button>
+        </div>
+      </div>
+
+      <!-- Order Panel Right — Delivery Form -->
+      <div class="order-form-panel" id="orderFormPanel" hidden>
+        <h3 class="form-title">Delivery Details</h3>
+        <form id="deliveryForm" class="delivery-form" novalidate>
+          <div class="form-group">
+            <label for="custName">Full Name <span aria-label="required">*</span></label>
+            <input type="text" id="custName" name="custName" placeholder="Your name" required maxlength="80" autocomplete="name" />
+            <span class="field-error" id="custNameErr" role="alert" aria-live="polite"></span>
+          </div>
+          <div class="form-group">
+            <label for="custPhone">Phone Number <span aria-label="required">*</span></label>
+            <input type="tel" id="custPhone" name="custPhone" placeholder="+233 000 000 000" required maxlength="20" autocomplete="tel" />
+            <span class="field-error" id="custPhoneErr" role="alert" aria-live="polite"></span>
+          </div>
+          <div class="form-group">
+            <label for="custAddress">Delivery Address <span aria-label="required">*</span></label>
+            <textarea id="custAddress" name="custAddress" placeholder="Street, Area, Landmark..." required maxlength="300" rows="3" autocomplete="street-address"></textarea>
+            <span class="field-error" id="custAddressErr" role="alert" aria-live="polite"></span>
+          </div>
+          <div class="form-group">
+            <label for="custNotes">Special Instructions</label>
+            <textarea id="custNotes" name="custNotes" placeholder="Allergies, spice level, etc." maxlength="200" rows="2"></textarea>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SPACE RENTAL SECTION
+============================================================ -->
+<section class="spaces-section section" id="spaces" aria-label="Space rental information">
+  <div class="container">
+    <div class="spaces-banner reveal">
+      <div class="spaces-content">
+        <span class="section-tag" style="background: rgba(255,255,255,0.1); color: white; border-color: rgba(255,255,255,0.2);">Premium Space Rental</span>
+        <h2 class="spaces-title">Create It. Host It.<br /><span class="text-accent">Own the Experience.</span></h2>
+        <p class="spaces-subtitle">Host your next event in our versatile East Legon space. Perfect for any unique occasion.</p>
+        
+        <div class="spaces-grid">
+          <div class="spaces-list-card">
+            <h3>Host Your Next:</h3>
+            <ul>
+              <li><i class="fa-solid fa-heart"></i> Bridal or baby showers</li>
+              <li><i class="fa-solid fa-sun"></i> Picnics & private hangouts</li>
+              <li><i class="fa-solid fa-briefcase"></i> Meetings & conferences</li>
+              <li><i class="fa-solid fa-palette"></i> Sip & paint sessions</li>
+              <li><i class="fa-solid fa-users"></i> Team hangouts</li>
+            </ul>
+          </div>
+          <div class="spaces-list-card">
+            <h3>Available Add-ons:</h3>
+            <ul>
+              <li><i class="fa-solid fa-wand-magic-sparkles"></i> Custom Décor & Styling</li>
+              <li><i class="fa-solid fa-gamepad"></i> Board Games & Karaoke</li>
+              <li><i class="fa-solid fa-utensils"></i> Professional Catering</li>
+              <li><i class="fa-solid fa-tv"></i> Movie / Watch Party Setup</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="spaces-cta-box">
+          <div class="pricing-info">
+            <span class="label">Space Rental</span>
+            <span class="value">₵450 <small>/ hr</small></span>
+          </div>
+          <a href="https://wa.me/233504399821?text=Hello%20Nexus%209!%20I%20am%20interested%20in%20booking%20the%20event%20space.%20Can%20you%20provide%20more%20details?" 
+             target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+            <i class="fa-brands fa-whatsapp"></i> Book Now
+          </a>
+        </div>
+        <p class="terms-legal">T&Cs apply to add-ons.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     LOCATION SECTION
+============================================================ -->
+<section class="location-section section" id="location" aria-label="Our location">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Find Us</span>
+      <h2 class="section-title">Our <span class="text-accent">Locations</span></h2>
+      <p class="section-sub">Visit us or get it delivered to your door</p>
+    </div>
+
+    <div class="location-layout">
+      <div class="location-info">
+        <div class="branch-card active-branch">
+          <h3 class="branch-name"><i class="fa-solid fa-map-marker-alt" aria-hidden="true"></i> Main Branch</h3>
+          <p class="branch-address">East Legon (Opp. Lycée Français), Accra, Ghana</p>
+          <div class="branch-hours">
+            <div class="hours-row"><span>Mon – Fri</span><span>8:00 AM – 11:00 PM</span></div>
+            <div class="hours-row"><span>Saturday</span><span>8:00 AM – 12:00 AM</span></div>
+            <div class="hours-row"><span>Sunday</span><span>10:00 AM – 10:00 PM</span></div>
+          </div>
+          <div class="branch-actions">
+            <a href="https://www.google.com/maps/dir/?api=1&destination=East+Legon+Opp+Lycee+Francais+Accra" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="directionsBtn1">
+              <i class="fa-solid fa-directions" aria-hidden="true"></i> Get Directions
+            </a>
+            <a href="tel:+233504399821" class="btn btn-outline" id="callBranch1">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i> Call Branch
+            </a>
+          </div>
+        </div>
+
+        <div class="branch-card">
+          <h3 class="branch-name"><i class="fa-solid fa-map-marker-alt" aria-hidden="true"></i> Nexus 9 Event Space</h3>
+          <p class="branch-address">East Legon (Opp. Lycée Français), Accra — Event & Space Rental</p>
+          <div class="branch-hours">
+            <div class="hours-row"><span>Space Rental</span><span>GHS 450 / hour</span></div>
+            <div class="hours-row"><span>Mon – Sun</span><span>By Appointment</span></div>
+          </div>
+          <div class="branch-actions">
+            <a href="https://www.google.com/maps/dir/?api=1&destination=East+Legon+Accra+Ghana" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="directionsBtn2">
+              <i class="fa-solid fa-directions" aria-hidden="true"></i> Book the Space
+            </a>
+            <a href="tel:+233504399821" class="btn btn-outline" id="callBranch2">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i> Call Branch
+            </a>
+          </div>
+        </div>
+
+        <div class="delivery-zone">
+          <h4><i class="fa-solid fa-motorcycle" aria-hidden="true"></i> Delivery Coverage</h4>
+          <p>We deliver within <strong>10km radius</strong> of East Legon. Average delivery time: <strong>15–30 mins</strong>.</p>
+          
+          <div class="partner-orders">
+            <p class="partner-title">Order via Our Partners:</p>
+            <div class="partner-btns">
+              <a href="https://food.bolt.eu/en-US/" target="_blank" rel="noopener noreferrer" class="btn-partner bolt-btn">
+                <i class="fa-solid fa-bolt" aria-hidden="true"></i> Bolt Food
+              </a>
+              <a href="https://nightmarketgh.com/" target="_blank" rel="noopener noreferrer" class="btn-partner nightmarket-btn">
+                <i class="fa-solid fa-store" aria-hidden="true"></i> Night Market
+              </a>
+            </div>
+          </div>
+
+          <div class="zone-tags">
+            <span class="zone-tag">East Legon</span>
+            <span class="zone-tag">Adjiringanor</span>
+            <span class="zone-tag">Ashiyie</span>
+            <span class="zone-tag">Haatso</span>
+            <span class="zone-tag">Atomic Junction</span>
+            <span class="zone-tag">Madina</span>
+            <span class="zone-tag">Legon</span>
+            <span class="zone-tag">Aburi Rd</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-container">
+        <iframe
+          id="mapEmbed"
+          title="Nexus 9 Bite & Bounce exact location on Google Maps"
+          src="https://maps.google.com/maps?q=Nexus+9+Events+%26+Spaces%2C+East+Legon%2C+Accra&t=&z=15&ie=UTF8&iwloc=&output=embed"
+          width="100%"
+          height="450"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     REVIEWS / TESTIMONIALS
+============================================================ -->
+<section class="reviews-section section" id="reviews" aria-label="Customer reviews">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Social Proof</span>
+      <h2 class="section-title">What Customers <span class="text-accent">Say</span></h2>
+      <div class="overall-rating" aria-label="Overall rating 4.9 out of 5">
+        <div class="big-stars" aria-hidden="true">★★★★★</div>
+        <strong>4.9 / 5.0</strong>
+        <span>from 1,200+ reviews</span>
+      </div>
+      <button class="btn btn-outline btn-sm" id="openReviewFormBtn" style="margin-top: 2rem;">
+        <i class="fa-solid fa-pen-to-square"></i> Write a Review
+      </button>
+    </div>
+
+    <div class="reviews-carousel" id="reviewsCarousel" aria-label="Customer testimonials carousel">
+      <div class="reviews-track" id="reviewsTrack">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+    <div class="carousel-controls" aria-label="Testimonials navigation">
+      <button class="carousel-btn prev" id="reviewsPrev" aria-label="Previous testimonial">
+        <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+      </button>
+      <div class="carousel-dots" id="reviewsDots" role="tablist" aria-label="Testimonial navigation dots"></div>
+      <button class="carousel-btn next" id="reviewsNext" aria-label="Next testimonial">
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <!-- Review Submission Form (Hidden by default) -->
+    <div class="review-form-container" id="reviewFormContainer" hidden>
+      <div class="review-form-card">
+        <div class="card-header">
+          <h3>Share Your Experience</h3>
+          <button class="close-btn" id="closeReviewFormBtn">&times;</button>
+        </div>
+        <form id="customerReviewForm" class="review-form" novalidate>
+          <div class="form-group">
+            <label>Your Rating</label>
+            <div class="star-rating-input">
+              <input type="radio" name="rating" value="5" id="star5" required /><label for="star5">★</label>
+              <input type="radio" name="rating" value="4" id="star4" /><label for="star4">★</label>
+              <input type="radio" name="rating" value="3" id="star3" /><label for="star3">★</label>
+              <input type="radio" name="rating" value="2" id="star2" /><label for="star2">★</label>
+              <input type="radio" name="rating" value="1" id="star1" /><label for="star1">★</label>
+            </div>
+            <span class="field-error" id="ratingErr"></span>
+          </div>
+          <div class="form-group">
+            <label for="revName">Full Name</label>
+            <input type="text" id="revName" name="revName" placeholder="Your name" required maxlength="50" />
+            <span class="field-error" id="revNameErr"></span>
+          </div>
+          <div class="form-group">
+            <label for="revText">Your Review</label>
+            <textarea id="revText" name="revText" placeholder="What did you love about our food or service?" required maxlength="500" rows="4"></textarea>
+            <span class="field-error" id="revTextErr"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block" id="submitReviewBtn">
+            Submit Review
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACT PAGE
+============================================================ -->
+<section class="contact-section section" id="contact" aria-label="Contact us">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Get In Touch</span>
+      <h2 class="section-title">Contact <span class="text-accent">Us</span></h2>
+      <p class="section-sub">We'd love to hear from you. Message us anytime.</p>
+    </div>
+
+    <div class="contact-layout">
+      <!-- Contact Info -->
+      <div class="contact-info">
+        <div class="contact-card">
+          <a href="https://wa.me/233504399821?text=Hello%20Nexus%209%20Bite%20%26%20Bounce%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener noreferrer" class="contact-link whatsapp-link" id="contactWhatsApp" aria-label="Chat on WhatsApp">
+            <div class="contact-icon whatsapp-icon"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></div>
+            <div>
+              <strong>WhatsApp Chat</strong>
+              <span>Tap to start chat</span>
+            </div>
+          </a>
+        </div>
+        <div class="contact-card">
+          <a href="tel:+233504399821" class="contact-link call-link" id="contactCall" aria-label="Call us">
+            <div class="contact-icon call-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></div>
+            <div>
+              <strong>Call Us</strong>
+              <span>Tap to call now</span>
+            </div>
+          </a>
+        </div>
+        <div class="contact-card">
+          <div class="contact-link email-link">
+            <div class="contact-icon email-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></div>
+            <div>
+              <strong>Email</strong>
+              <span>hello@nexus9biteandbounce.com</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <a href="https://www.instagram.com/nexus9spaces" target="_blank" rel="noopener noreferrer" class="contact-link instagram-link">
+            <div class="contact-icon instagram-icon"><i class="fa-brands fa-instagram" aria-hidden="true"></i></div>
+            <div>
+              <strong>Instagram</strong>
+              <span>@nexus9spaces</span>
+            </div>
+          </a>
+        </div>
+        <div class="contact-card">
+          <a href="https://www.tiktok.com/@nexus9spaces" target="_blank" rel="noopener noreferrer" class="contact-link tiktok-link">
+            <div class="contact-icon tiktok-icon"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></div>
+            <div>
+              <strong>TikTok</strong>
+              <span>@nexus9spaces</span>
+            </div>
+          </a>
+        </div>
+        <div class="contact-card location-card">
+          <div class="contact-link location-link">
+            <div class="contact-icon location-icon"><i class="fa-solid fa-map-marker-alt" aria-hidden="true"></i></div>
+            <div>
+              <strong>Our Location</strong>
+              <span>East Legon (Opp. Lycée Français), Accra</span>
+            </div>
+          </div>
+          <div class="map-container">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3970.526207186175!2d-0.15587762411933568!3d5.636615594344449!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfdf9ca7e84f5597%3A0xc4f469fc5f32a585!2sEast%20Legon%2C%20Accra!5e0!3m2!1sen!2sgh!4v1713580000000!5m2!1sen!2sgh" 
+              width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <form id="contactForm" class="contact-form" novalidate aria-label="Contact form">
+        <h3 class="form-title">Send Us a Message</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="contactName">Your Name <span aria-label="required">*</span></label>
+            <input type="text" id="contactName" name="contactName" placeholder="Full name" required maxlength="80" autocomplete="name" />
+            <span class="field-error" id="contactNameErr" role="alert" aria-live="polite"></span>
+          </div>
+          <div class="form-group">
+            <label for="contactPhone">Phone Number <span aria-label="required">*</span></label>
+            <input type="tel" id="contactPhone" name="contactPhone" placeholder="+233 000 000 000" required maxlength="20" autocomplete="tel" />
+            <span class="field-error" id="contactPhoneErr" role="alert" aria-live="polite"></span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="contactEmail">Email Address</label>
+          <input type="email" id="contactEmail" name="contactEmail" placeholder="you@example.com" maxlength="100" autocomplete="email" />
+          <span class="field-error" id="contactEmailErr" role="alert" aria-live="polite"></span>
+        </div>
+        <div class="form-group">
+          <label for="contactSubject">Subject <span aria-label="required">*</span></label>
+          <select id="contactSubject" name="contactSubject" required>
+            <option value="">Select a subject</option>
+            <option value="order">Order Inquiry</option>
+            <option value="catering">Catering Request</option>
+            <option value="delivery">Delivery Question</option>
+            <option value="complaint">Complaint</option>
+            <option value="feedback">Feedback</option>
+            <option value="other">Other</option>
+          </select>
+          <span class="field-error" id="contactSubjectErr" role="alert" aria-live="polite"></span>
+        </div>
+        <div class="form-group">
+          <label for="contactMessage">Message <span aria-label="required">*</span></label>
+          <textarea id="contactMessage" name="contactMessage" placeholder="Write your message here..." required maxlength="1000" rows="5"></textarea>
+          <span class="field-error" id="contactMessageErr" role="alert" aria-live="polite"></span>
+          <span class="char-count" id="contactMessageCount">0 / 1000</span>
+        </div>
+
+        <!-- Honeypot (anti-spam, hidden from humans) -->
+        <div class="hp-field" aria-hidden="true">
+          <input type="text" name="_hp_name" id="_hp_name" tabindex="-1" autocomplete="off" />
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg btn-block" id="contactSubmitBtn">
+          <span class="btn-text"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Send Message</span>
+          <span class="btn-loading" hidden><i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i> Sending...</span>
+        </button>
+
+        <div class="form-success" id="contactSuccess" hidden role="alert" aria-live="assertive">
+          <i class="fa-solid fa-check-circle" aria-hidden="true"></i>
+          <p>Thank you! We'll get back to you within 24 hours.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+============================================================ -->
+<footer class="footer" role="contentinfo">
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo" aria-label="Nexus 9 Spaces home">
+            <div class="nexus-logo">
+              <svg class="nexus-icon" viewBox="0 0 100 65" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M5 55H95V35C95 20 80 10 50 10C20 10 5 20 5 35V55Z" fill="currentColor" />
+                <path d="M12 55V44c0-2 1-3 3-3s3 1 3 3v11M24 55V44c0-2 1-3 3-3s3 1 3 3v11M36 55V44c0-2 1-3 3-3s3 1 3 3v11M48 55V44c0-2 1-3 3-3s3 1 3 3v11M60 55V44c0-2 1-3 3-3s3 1 3 3v11M72 55V44c0-2 1-3 3-3s3 1 3 3v11M84 55V44c0-2 1-3 3-3s3 1 3 3v11" stroke="white" stroke-width="1.2" />
+              </svg>
+              <div class="nexus-wordmark">
+                <div class="nexus-name-row">
+                  <span class="nexus-txt-green">NE<span class="nexus-x-mega"></span>US</span>
+                  <span class="nexus-9-box">9</span>
+                </div>
+                <div class="nexus-sub-txt">EVENTS</div>
+              </div>
+            </div>
+          </a>
+          <p class="footer-tagline">Connect, Create and Champion. Accra's favourite Cafe, Grill & Lounge in East Legon.</p>
+          <div class="social-links" aria-label="Social media links">
+            <a href="https://www.facebook.com/nexus9spaces" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="https://www.instagram.com/nexus9spaces" target="_blank" rel="noopener noreferrer" class="social-link instagram" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://www.tiktok.com/@nexus9spaces" target="_blank" rel="noopener noreferrer" class="social-link tiktok" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+            <a href="https://wa.me/233504399821" target="_blank" rel="noopener noreferrer" class="social-link whatsapp" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+            <a href="https://food.bolt.eu/en-US/" target="_blank" rel="noopener noreferrer" class="social-link bolt" aria-label="Bolt Food"><i class="fa-solid fa-bolt" aria-hidden="true"></i></a>
+            <a href="https://nightmarketgh.com/" target="_blank" rel="noopener noreferrer" class="social-link nightmarket" aria-label="Night Market"><i class="fa-solid fa-store" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#specials">Specials</a></li>
+            <li><a href="#order">Order Online</a></li>
+            <li><a href="#location">Locations</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#order">Dine-In</a></li>
+            <li><a href="#order">Takeaway</a></li>
+            <li><a href="#order">Delivery</a></li>
+            <li><a href="#contact">Catering</a></li>
+            <li><a href="#contact">Events</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><i class="fa-solid fa-phone" aria-hidden="true"></i> Reachable 24/7</li>
+            <li><i class="fa-solid fa-envelope" aria-hidden="true"></i> hello@nexus9biteandbounce.com</li>
+            <li><i class="fa-solid fa-map-marker-alt" aria-hidden="true"></i> East Legon (Opp. Lycée Français), Accra</li>
+            <li><i class="fa-solid fa-clock" aria-hidden="true"></i> Mon–Sun: 8AM–11PM</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>&copy; <span id="footerYear"></span> Nexus 9 Bite &amp; Bounce Cafe &amp; Grill. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#terms">Terms of Service</a>
+        <a href="#refund">Refund Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================================================
+     FLOATING BUTTONS (Fixed)
+============================================================ -->
+<div class="fab-container" aria-label="Quick action buttons">
+  <a href="https://wa.me/233504399821?text=Hello%20Nexus%209%20Bite%20%26%20Bounce!%20I%20would%20like%20to%20order%20some%20food." target="_blank" rel="noopener noreferrer" class="fab fab-whatsapp" id="fabWhatsApp" aria-label="Order via WhatsApp">
+    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+    <span class="fab-tooltip">Order on WhatsApp</span>
+  </a>
+  <a href="tel:+233504399821" class="fab fab-call" id="fabCall" aria-label="Call us now">
+    <i class="fa-solid fa-phone" aria-hidden="true"></i>
+    <span class="fab-tooltip">Call Us</span>
+  </a>
+  <button class="fab fab-scroll-top" id="fabScrollTop" aria-label="Scroll to top" hidden>
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+    <span class="fab-tooltip">Back to top</span>
+  </button>
+</div>
+
+<!-- ============================================================
+     MEAL MODAL
+============================================================ -->
+<div class="modal-overlay" id="mealModal" role="dialog" aria-modal="true" aria-labelledby="modalMealName" hidden>
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="Close meal details">
+      <i class="fa-solid fa-times" aria-hidden="true"></i>
+    </button>
+    <div class="modal-img-wrap">
+      <img id="modalMealImg" src="" alt="" loading="lazy" />
+    </div>
+    <div class="modal-content">
+      <div class="modal-tags" id="modalTags"></div>
+      <h2 id="modalMealName" class="modal-title"></h2>
+      <p id="modalMealDesc" class="modal-desc"></p>
+      <div class="modal-price" id="modalMealPrice"></div>
+      <div class="modal-quantity">
+        <label for="modalQty">Quantity</label>
+        <div class="qty-control">
+          <button class="qty-btn" id="qtyMinus" aria-label="Decrease quantity">−</button>
+          <input type="number" id="modalQty" value="1" min="1" max="20" aria-label="Item quantity" readonly />
+          <button class="qty-btn" id="qtyPlus" aria-label="Increase quantity">+</button>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-primary btn-lg" id="modalAddToCart" aria-label="Add to cart">
+          <i class="fa-solid fa-cart-plus" aria-hidden="true"></i> Add to Cart
+        </button>
+        <button class="btn btn-whatsapp btn-lg" id="modalWhatsApp" aria-label="Order this on WhatsApp">
+          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Order Now
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Toast Notification -->
+<div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
